@@ -1,5 +1,7 @@
 Lava parcels are represented by elliptical lobes having a constant area and a prescribed thickness (i.e. the volume is fixed).
 
+\( \epsilon \ E \)
+
 The geometry of the a new elliptical parcel l<sub>i</sub> (the lobe) is defined by the eccentricity e<sub>i</sub> and by the azimuthal orientation of the major axis of the ellipse az<sub>i</sub>''. Lobe position, instead, is defined by the geographic coordinates (x<sub>i</sub>,y<sub>i</sub>) of the center of the ellipse (c<sub>i</sub>) representing the parcel. 
 
 The first parcel is set on the vent, then each parcel buds from the edge of a parcel (denoted as parent parcel), which has been already set. The point where the new parcel will bud (budding point, bp) is determined according to the following steps:
